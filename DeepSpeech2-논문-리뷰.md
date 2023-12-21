@@ -5,12 +5,18 @@
 ## 1. Architecture
 
 ![image](https://github.com/GoX2Maker/ConnectsLab_Speech/assets/132239072/a14d279e-bb96-48b3-8a12-c5ff439a6df0)
-
-- 최대 11개의 계층을 가지는 architecture 사용 (recurrent layer, convolutional layer…)
-- 연산량이 많아 최적화, 연산이 중요
-- 최적화 → RNN에 대해 Batch Normalization, SortaGrad 사용 → 계산량 3배 감소
+- 기존 Deep Speech와 유사한 아키텍쳐 → 더 깊은 계층을 쌓음 (대량 데이터 학습)
+ - 양방향 순환 레이어와 컨볼루션 레이어를 호함하는 최대 11개의 레이어로 구성된 아키텍쳐 탐색
+ - 최대 11개의 계층을 가지는 architecture 사용 (recurrent layer, convolutional layer…)
+- 고 연산량의 리스크를 해결 → 최적화, 연산
+ - 최적화 → RNN에 대해 Batch Normalization, SortaGrad 사용 → 계산량 3배 감소
 - unidirectional recurrent layers 만 사용하면 더 좋은 결과 도출
-
+- 기존 MLP 계층 → CNN 계층 대체 사용 
+ 1) 하나 이상의 Convolutional Layers : Input 데이터인 Spectrogram 내 주요 Feature를 뽑아냄
+ 2) 양방향 RNN(Vanilla or GRU / Uni or Bidirectional) Layers 
+ 3) Batch Normalization : 효과적인 최적화 
+ 4) Fully Connected Layer 
+ 5) CTC Loss Function : Input Audio 문자 예측하기 위해 Train하여 Output 반환.   
 ### 1.1. Batch Normalization
 
 - RNN 에서 깊은 모델일수록 sequence-wise normalization이 효과 좋음
