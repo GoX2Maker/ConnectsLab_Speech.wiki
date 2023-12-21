@@ -26,3 +26,4 @@
 - [음성인식 알고리즘 요약](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/%EC%9D%8C%EC%84%B1%EC%9D%B8%EC%8B%9D-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%9A%94%EC%95%BD)
 - [End-to-End ASR](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/End%E2%80%90to%E2%80%90End-ASR)
 - [Deepspeech2 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/DeepSpeech2-%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0)
+- [wav2vec 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/wav2vec-%EB%85%BC%EB%AC%B8-%EC%9A%94%EC%95%BD)
