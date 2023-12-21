@@ -12,11 +12,11 @@
  - 최적화 → RNN에 대해 Batch Normalization, SortaGrad 사용 → 계산량 3배 감소
 3. unidirectional recurrent layers 만 사용하면 더 좋은 결과 도출
 4. 기존 MLP 계층 → CNN 계층 대체 사용 
- 1) 하나 이상의 Convolutional Layers : Input 데이터인 Spectrogram 내 주요 Feature를 뽑아냄
- 2) 양방향 RNN(Vanilla or GRU / Uni or Bidirectional) Layers 
- 3) Batch Normalization : 효과적인 최적화 
- 4) Fully Connected Layer 
- 5) CTC Loss Function : Input Audio 문자 예측하기 위해 Train하여 Output 반환.   
+- 하나 이상의 Convolutional Layers : Input 데이터인 Spectrogram 내 주요 Feature를 뽑아냄
+- 양방향 RNN(Vanilla or GRU / Uni or Bidirectional) Layers 
+- Batch Normalization : 효과적인 최적화 
+- Fully Connected Layer 
+- CTC Loss Function : Input Audio 문자 예측하기 위해 Train하여 Output 반환.   
 ### 1.1. Batch Normalization
 
 - RNN 에서 깊은 모델일수록 sequence-wise normalization이 효과 좋음
