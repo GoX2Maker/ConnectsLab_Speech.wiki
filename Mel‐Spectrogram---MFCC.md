@@ -15,7 +15,8 @@
 
 # 2. Mel Scale
 
-## Mel : 사람의 달팽이관을 모티브로 따온 값.
+## Mel 
+사람의 달팽이관을 모티브로 따온 값.
 
     - 달팽이관의 각 부분은 각기 다른 진동수(주파수)를 감지 → 이를 기반으로 소리를 인식
     - 주파수가 낮은 대역에서는 주파수의 변화를 잘 감지
@@ -26,7 +27,9 @@
 # 3. MFCC
     - MFCC 추출과정을 설명한 블록 다이어그램
     - Pre-emphasis, Sampling and Windowing, FFT, Mel Filter Bank, Discrete Cosine Transform의 순서대로 진행됨.
+
 ## Pre-Emphasis
+
     - High-pass Filter
     - 사람이 발성할 때, 몸의 구조 때문에 실제로 낸 소리에서 고주파 성분이 줄어든 상태로 소리가 나옴.
         → 가장 먼저 줄어든 고주파 성분을 변조가 강하게 걸리도록 High-pass Filter를 적용.
