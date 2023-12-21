@@ -28,3 +28,4 @@
 - [Deepspeech2 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/DeepSpeech2-%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0)
 - [wav2vec 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/wav2vec-%EB%85%BC%EB%AC%B8-%EC%9A%94%EC%95%BD)
 - [whisper 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/whisper-%EB%85%BC%EB%AC%B8-%EC%9A%94%EC%95%BD)
+- [CTC Loss](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/CTC-Loss)
