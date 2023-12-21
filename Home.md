@@ -1,5 +1,5 @@
 # Intro
-![image](https://github.com/GoX2Maker/ConnectsLab_Speech/assets/132239072/8e4b6bd1-3d6b-4de0-991b-eb9259617b0d)
+![image](https://github.com/GoX2Maker/ConnectsLab_Speech/assets/132239072/11546900-b5ad-4a0e-825a-5b93273ebe64)
 
 커넥츠랩의 데일리 미션 음성데이터 분석 피드백 시스템 개발 프로젝트입니다.   
 비폭력 대화를 통해 아이와 부모 간 건강한 연결을 위한 서비스를 목적으로 하고 있습니다.
