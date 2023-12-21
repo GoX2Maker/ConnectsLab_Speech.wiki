@@ -1,17 +1,13 @@
 ## 1) wav2vec 1.0
 
 - 참고
-    - 논문
-        
-        [wav2vec: Unsupervised Pre-training for Speech Recognition](https://arxiv.org/abs/1904.05862)
-        
-    - 논문 리뷰
-        
-        [(Speech Recognition) Wav2Vec(1.0) 리뷰 및 설명](https://zerojsh00.github.io/posts/Wav2Vec/)
-        
-        [wav2vec 리뷰](https://kaen2891.tistory.com/79)
-        
-        [Wav2Vec](https://ratsgo.github.io/speechbook/docs/neuralfe/wav2vec)
+    > - 논문   
+    >     [wav2vec: Unsupervised Pre-training for Speech Recognition](https://arxiv.org/abs/1904.05862)
+    >     
+    > - 논문 리뷰   
+    >     [(Speech Recognition) Wav2Vec(1.0) 리뷰 및 설명](https://zerojsh00.github.io/posts/Wav2Vec/)   
+    >     [wav2vec 리뷰](https://kaen2891.tistory.com/79)   
+    >     [Wav2Vec](https://ratsgo.github.io/speechbook/docs/neuralfe/wav2vec)   
         
 
 ### 1. wav2vec 1.0
@@ -81,13 +77,11 @@
 ## 2) wav2vec 2.0
 
 - 참고
-    - 논문
-        
-        [wav2vec 2.0: A Framework for Self-Supervised Learning of Speech...](https://arxiv.org/abs/2006.11477)
-        
-    - 논문 리뷰
-        
-        [wav2vec 2.0 기초개념 정리](https://nongnongai.tistory.com/34)
+    > - 논문   
+    >     [wav2vec 2.0: A Framework for Self-Supervised Learning of Speech...](https://arxiv.org/abs/2006.11477)
+    >     
+    > - 논문 리뷰   
+    >     [wav2vec 2.0 기초개념 정리](https://nongnongai.tistory.com/34)
         
 
 ### 1. wav2vec 2.0
