@@ -30,6 +30,7 @@
 ## 1. **Architecture**
 
 ![image](https://github.com/GoX2Maker/ConnectsLab_Speech/assets/132239072/a14d279e-bb96-48b3-8a12-c5ff439a6df0)
+
 **1. 특징**
 - 기존 Deep Speech와 유사한 아키텍쳐 → 더 깊은 계층을 쌓음 (대량 데이터 학습)
     - 양방향 순환 레이어와 컨볼루션 레이어를 호함하는 최대 11개의 레이어로 구성된 아키텍쳐 탐색
