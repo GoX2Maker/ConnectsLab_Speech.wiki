@@ -5,18 +5,29 @@
 ## 1. Architecture
 
 ![image](https://github.com/GoX2Maker/ConnectsLab_Speech/assets/132239072/a14d279e-bb96-48b3-8a12-c5ff439a6df0)
-1. 기존 Deep Speech와 유사한 아키텍쳐 → 더 깊은 계층을 쌓음 (대량 데이터 학습)
+1. 특징
+- 기존 Deep Speech와 유사한 아키텍쳐 → 더 깊은 계층을 쌓음 (대량 데이터 학습)
     - 양방향 순환 레이어와 컨볼루션 레이어를 호함하는 최대 11개의 레이어로 구성된 아키텍쳐 탐색
     - 최대 11개의 계층을 가지는 architecture 사용 (recurrent layer, convolutional layer…)
-2. 고 연산량의 리스크를 해결 → 최적화, 연산
+- 고 연산량의 리스크를 해결 → 최적화, 연산
     - 최적화 → RNN에 대해 Batch Normalization, SortaGrad 사용 → 계산량 3배 감소
-3. unidirectional recurrent layers 만 사용하면 더 좋은 결과 도출
-4. 기존 MLP 계층 → CNN 계층 대체 사용 
+- unidirectional recurrent layers 만 사용하면 더 좋은 결과 도출
+- 기존 MLP 계층 → CNN 계층 대체 사용 
     - 하나 이상의 Convolutional Layers : Input 데이터인 Spectrogram 내 주요 Feature를 뽑아냄
     - 양방향 RNN(Vanilla or GRU / Uni or Bidirectional) Layers 
     - Batch Normalization : 효과적인 최적화 
     - Fully Connected Layer 
     - CTC Loss Function : Input Audio 문자 예측하기 위해 Train하여 Output 반환.   
+
+2. 이점. 
+- **음성인식에 유리한 아키텍쳐**
+    - 엔드투엔드 딥러닝 접근방식을 사용 ⇒ 소음환경, 악센트, 타 언어가 포함된 다양한 음성 처리 기법
+- **대규모 학습 데이터 적용**
+    - 고성능 컴퓨팅 기법 HPC 기술 → 이전보다 속도 향상 (약 7배)
+    - 데이터센터 내 GPU를 사용한 Batch Dispatch 기술 → 대규모 사용자, 저렴한 배포
+- **효율적 학습**
+    - CTC Loss 구현 (= 입력 프레임에 레이블을 달아놓지 않아도 음성인식 모델을 학습)
+    - 인간 작업자의 전사와 경쟁할 수 있는 수준으로 끌어올림.
 
 ### 1.1. Batch Normalization
 
