@@ -29,3 +29,4 @@
 - [wav2vec 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/wav2vec-%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0)
 - [whisper 논문 리뷰](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/whisper-%EB%85%BC%EB%AC%B8-%EB%A6%AC%EB%B7%B0)
 - [CTC Loss](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/CTC-Loss)
+- [MFCC](https://github.com/GoX2Maker/ConnectsLab_Speech/wiki/Mel%E2%80%90Spectrogram---MFCC)
